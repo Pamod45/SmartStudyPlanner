@@ -53,6 +53,7 @@ fastlane/test_output/
 Resources/
 
 PROJECT_CONTEXT.md
+GoogleService-Info.plist
 
 # Backend
 /backend/node_modules/
